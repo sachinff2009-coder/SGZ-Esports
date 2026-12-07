@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SGZ ESPORTS - Registration</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 20px;
+  background: #100a19;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+.container {
+  max-width: 480px;
+  margin: 25px auto;
+  padding: 24px;
+  background: #21172d;
+  border: 1px solid #7852a0;
+  border-radius: 16px;
+}
+h1 {
+  color: #f5bd42;
+  text-align: center;
+}
+p { text-align: center; color: #ccc; }
+label {
+  display: block;
+  margin: 16px 0 7px;
+  font-weight: bold;
+}
+input, select {
+  width: 100%;
+  padding: 13px;
+  border-radius: 8px;
+  border: 1px solid #70518b;
+  background: #130d1c;
+  color: white;
+  font-size: 16px;
+}
+button {
+  width: 100%;
+  margin-top: 24px;
+  padding: 15px;
+  background: #f5bd42;
+  color: #170e20;
+  border: 0;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: bold;
+}
+#message {
+  color: #f5bd42;
+  text-align: center;
+  margin-top: 15px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+<h1>SGZ ESPORTS</h1>
+<p>OFFICIAL TOURNAMENT REGISTRATION</p>
+
+<h2>Join The Battle!</h2>
+
+<form id="regForm">
+
+<label>Player Name</label>
+<input type="text" name="player" required>
+
+<label>Free Fire UID</label>
+<input type="text" name="uid" required>
+
+<label>In-Game Name</label>
+<input type="text" name="ign" required>
+
+<label>WhatsApp Number</label>
+<input type="tel" name="phone"
+pattern="[0-9]{10}" maxlength="10"
+inputmode="numeric" required>
+
+<label>Select Tournament</label>
+<select name="tournament" required>
+<option value="">Choose Tournament</option>
+<option>Solo Battle Royale</option>
+<option>Duo Battle Royale</option>
+<option>Squad Battle Royale</option>
+<option>CS Headshot</option>
+<option>Squad Clash Squad</option>
+</select>
+
+<label>Team Name (Optional)</label>
+<input type="text" name="team">
+
+<button type="submit">REGISTER NOW</button>
+<p id="message"></p>
+</form>
+</div>
+
+<script>
+document.getElementById("regForm")
+.addEventListener("submit", function(e) {
+  e.preventDefault();
+  document.getElementById("message").textContent =
+  "Registration form design ready! Submission system is being connected.";
+});
+</script>
+
+</body>
+  </html>
+  
